@@ -8,9 +8,9 @@ const insertFields = [
       identifier: "options",
       defaultValue: {},
       explanation: "",
-      filler: "Add Option",
-      mandatory: false,
+      filler: "Add Option",             
     },
+
     conditions: {
       visibility: {
         visibleWhenIdentifiersEqualAnyOf: {
